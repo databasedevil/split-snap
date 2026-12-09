@@ -11,7 +11,7 @@ A lightweight AutoHotkey v2 script that splits an ultrawide monitor (built for t
 
 ## Setup
 1. Install [AutoHotkey v2](https://www.autohotkey.com/).
-2. Double-click `SplitSnap.ahk`.
-3. Optional: compile to a standalone `.exe` with Ahk2Exe (installed with AutoHotkey).
+2. Keep `SplitSnap.ico` next to the script and double-click `SplitSnap.ahk`.
+3. Optional: compile to a standalone `.exe` with Ahk2Exe (installed with AutoHotkey); the icon is built in automatically.
 
 Settings (grid size, gap, colors, modifier keys) are at the top of the script.

@@ -1,6 +1,10 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
 Persistent
+;@Ahk2Exe-SetMainIcon SplitSnap.ico
+;@Ahk2Exe-SetDescription Split Snap
+if !A_IsCompiled && FileExist(A_ScriptDir "\SplitSnap.ico")
+    TraySetIcon(A_ScriptDir "\SplitSnap.ico")
 
 ; =====================================================================
 ;  Split Snap: splits an ultrawide (e.g. Odyssey G9) into two halves,
